@@ -1,0 +1,194 @@
+{
+ "sarcastic:1:text": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:1:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:1:both": {
+  "pred": false,
+  "truth": true
+ },
+ "neutral_tone:1:text": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:1:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:1:both": {
+  "pred": true,
+  "truth": false
+ },
+ "sarcastic:2:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:2:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:2:both": {
+  "pred": false,
+  "truth": true
+ },
+ "neutral_tone:2:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:2:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:2:both": {
+  "pred": false,
+  "truth": false
+ },
+ "sarcastic:3:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:3:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:3:both": {
+  "pred": false,
+  "truth": true
+ },
+ "neutral_tone:3:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:3:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:3:both": {
+  "pred": false,
+  "truth": false
+ },
+ "sarcastic:4:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:4:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:4:both": {
+  "pred": true,
+  "truth": true
+ },
+ "neutral_tone:4:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:4:audio": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:4:both": {
+  "pred": false,
+  "truth": false
+ },
+ "sarcastic:5:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:5:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:5:both": {
+  "pred": false,
+  "truth": true
+ },
+ "neutral_tone:5:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:5:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:5:both": {
+  "pred": true,
+  "truth": false
+ },
+ "sarcastic:6:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:6:audio": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:6:both": {
+  "pred": true,
+  "truth": true
+ },
+ "neutral_tone:6:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:6:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:6:both": {
+  "pred": false,
+  "truth": false
+ },
+ "sarcastic:7:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:7:audio": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:7:both": {
+  "pred": true,
+  "truth": true
+ },
+ "neutral_tone:7:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:7:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:7:both": {
+  "pred": true,
+  "truth": false
+ },
+ "sarcastic:8:text": {
+  "pred": true,
+  "truth": true
+ },
+ "sarcastic:8:audio": {
+  "pred": false,
+  "truth": true
+ },
+ "sarcastic:8:both": {
+  "pred": false,
+  "truth": true
+ },
+ "neutral_tone:8:text": {
+  "pred": true,
+  "truth": false
+ },
+ "neutral_tone:8:audio": {
+  "pred": false,
+  "truth": false
+ },
+ "neutral_tone:8:both": {
+  "pred": false,
+  "truth": false
+ }
+}
