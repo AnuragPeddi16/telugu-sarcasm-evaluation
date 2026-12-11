@@ -1,0 +1,20 @@
+# Python 3.12
+# For an NVIDIA GPU, install torch and torchaudio from https://pytorch.org first;
+# otherwise the default Windows packages are CPU-only (slower, same scripts).
+
+# yi_dedup.py (needs only numpy)
+numpy==2.5.5
+
+# scripts/humour_sarcasm_stats.py
+pandas==3.1.1
+scipy==1.18.1
+
+# scripts/audio_humour_metrics.py
+torch==2.11.0
+torchaudio==2.11.0
+librosa==1.0.1
+soundfile==0.14.0
+praat-parselmouth==0.4.7      # prosody
+transformers==5.23.0          # laughter, valence
+funasr==1.4.29                # emotion
+audiobox-aesthetics==0.0.4    # aesthetics
